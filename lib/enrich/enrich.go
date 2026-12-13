@@ -442,8 +442,8 @@ func decide(c []*callSite) (m *callSite, sites int, cands []*callSite) {
 }
 
 func pkgBase(pkgPath string) string {
-	if i := strings.LastIndex(pkgPath, "/"); i >= 0 {
-		return pkgPath[i+1:]
+	if _, after, ok := strings.CutLast(pkgPath, "/"); ok {
+		return after
 	}
 	return pkgPath
 }

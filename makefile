@@ -3,7 +3,7 @@ SHELL := /bin/bash
 
 GIT_COMMIT=$(shell git describe --always --long --dirty)
 GIT_VERSION=$(shell git describe --tags --dirty 2>/dev/null | sed 's/-\([0-9]*\)-g/+\1@g/' || echo dev)
-GOLANGCI_LINT_VERSION?=v2.12.2
+GOLANGCI_LINT_VERSION?=v2.16.0
 TEST_TIMEOUT?=15m
 
 # tfplugin protocol versions to vendor from terraform-plugin-go (see proto target)
