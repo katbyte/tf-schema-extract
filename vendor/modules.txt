@@ -31,10 +31,11 @@ github.com/hashicorp/yamux
 # github.com/inconshreveable/mousetrap v1.1.0
 ## explicit; go 1.18
 github.com/inconshreveable/mousetrap
-# github.com/katbyte/go-kt v0.9.6
+# github.com/katbyte/go-kt v0.12.1
 ## explicit; go 1.27.0
 github.com/katbyte/go-kt/clog
 github.com/katbyte/go-kt/cout
+github.com/katbyte/go-kt/internal/logenv
 github.com/katbyte/go-kt/version
 # github.com/mattn/go-colorable v0.1.16
 ## explicit; go 1.18
